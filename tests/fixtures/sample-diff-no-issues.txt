@@ -1,0 +1,21 @@
+diff --git a/src/utils/helpers.ts b/src/utils/helpers.ts
+index 1234567..abcdefg 100644
+--- a/src/utils/helpers.ts
++++ b/src/utils/helpers.ts
+@@ -10,6 +10,8 @@ export function formatDate(date: Date): string {
+   const day = date.getDate();
+   const month = date.toLocaleString("en-US", { month: "short" });
+   const year = date.getFullYear();
++  return `${day}-${month}-${year}`;
++}
+
+diff --git a/src/utils/helpers.test.ts b/src/utils/helpers.test.ts
+index 7654321..gfedcba 100644
+--- a/src/utils/helpers.test.ts
++++ b/src/utils/helpers/helpers.test.ts
+@@ -20,6 +20,8 @@ describe("formatDate", () => {
+   it("formats date correctly", () => {
+     const input = new Date(2024, 11, 5);
+     expect(formatDate(input)).toBe("5-Dec-2024");
++    expect(formatDate(new Date())).toMatch(/^\d{1,2}-[A-Z][a-z]{2}-\d{4}$/);
++  });

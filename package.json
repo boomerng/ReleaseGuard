@@ -1,0 +1,27 @@
+{
+  "name": "release-readiness-cli",
+  "version": "1.0.0",
+  "description": "Release Readiness MCP Server and CLI - Scan for secrets, PR hygiene issues, and generate executive briefs",
+  "bin": {
+    "release-readiness": "./src/cli-entry.ts"
+  },
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

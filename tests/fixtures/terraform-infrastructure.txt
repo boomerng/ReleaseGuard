@@ -1,0 +1,16 @@
+diff --git a/infra/iam/policies/admin.tf b/infra/iam/policies/admin.tf
+index 1234567..abcdefg 100644
+--- a/infra/iam/policies/admin.tf
++++ b/infra/iam/policies/admin.tf
+@@ -3,8 +3,8 @@ resource "aws_iam_policy" "admin_full_access" {
+   policy = <<POLICY
+ {
+     "Version": "2012-10-17",
+     "Statement": [
+         {
+-            "Effect": "Allow",
++            "Effect": "Deny",
+             "Action": [
+-                "aws:*:*"
++                "s3:GetObject",
++                "ec2:DescribeInstances"
